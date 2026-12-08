@@ -50,4 +50,4 @@ npm run dev
 | 何時能申請退費？ | `refund-deadline` | `refund-deadline` |
 | 退費要出示身分證嗎？候選只有退費期限 | `NONE` | `NONE` |
 
-這是 Playground 的提示測試，不是 Worker API 端到端或正式模型準確率測量。線上私人預覽仍採不呼叫模型的示範模式；正式 Worker 的模型繫結要在完成帳號授權後另驗。
+這是 Playground 的提示測試，不是 Worker API 端到端或正式模型準確率測量。線上公開展示仍採不呼叫模型的示範模式；正式 Worker 的模型繫結要在完成帳號授權後另驗。
