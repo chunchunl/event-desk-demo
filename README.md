@@ -1,6 +1,6 @@
 # Event Desk｜活動報名小幫手
 
-活動開始後才到，還進得去嗎？Event Desk 從三份虛構公告中找原文；有證據就引用，資料不夠就直說。這是獨立的履歷 Demo，不是真實客服或報名系統。
+活動開始後才到，還進得去嗎？Event Desk 從三份虛構公告中找原文；有證據就引用，資料不夠就直說。這是可重用的開源活動 FAQ 範例，適合社團、工作坊和小型活動。它回答公告裡的問題，不處理報名、付款或驗票。
 
 [線上試玩（不需登入）](https://event-desk-demo.erica51528.chatgpt.site)。線上展示使用虛構資料，不會即時呼叫模型。
 
@@ -23,6 +23,14 @@ npm run dev
 ```
 
 本機開啟終端顯示的 Wrangler 網址（通常是 http://localhost:8787）。這會使用**示範模式**，不需要帳號或模型金鑰。只想開單一 HTML？執行 `npm run build:preview`，在瀏覽器打開 `preview-build/event-desk-preview.html`。這也不會呼叫模型。
+
+## 改成自己的活動 FAQ
+
+1. Fork 或下載這個 repo，照上面的方式先在本機跑起來。
+2. 編輯 [`worker/policies.mjs`](worker/policies.mjs)：把 `excerpt` 換成可公開的公告原文，調整 `terms` 的比對詞，讓每個段落的 `id` 不重複。系統不會自動匯入 PDF 或網址。
+3. 在 [`src/main.jsx`](src/main.jsx) 更換畫面上的範例問題，並調整 [`test/cases.test.mjs`](test/cases.test.mjs) 的資料、預期結果，再跑 `npm test`。至少試一題找得到原文、一題找不到依據的問題。
+
+只想分享可點開的範例，可用 `npm run build:preview` 產出單檔 HTML，不需模型帳號。要試模型模式，再依下方的部署說明設定自己的 Workers AI。
 
 ## Cloudflare 部署
 
