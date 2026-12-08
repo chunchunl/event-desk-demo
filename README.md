@@ -2,7 +2,7 @@
 
 活動開始後才到，還進得去嗎？Event Desk 從三份虛構公告中找原文；有證據就引用，資料不夠就直說。這是可重用的開源活動 FAQ 範例，適合社團、工作坊和小型活動。它回答公告裡的問題，不處理報名、付款或驗票。
 
-[線上試玩（不需登入）](https://event-desk-demo.erica51528.chatgpt.site)。線上展示使用虛構資料，不會即時呼叫模型。
+[Cloudflare Workers 線上試玩（不需登入）](https://event-desk-demo.erica51528.workers.dev/)。線上展示使用虛構資料和靜態示範模式，不會即時呼叫模型。
 
 ## 試這三題
 
