@@ -1,0 +1,7 @@
+{
+  "name": "event-desk-demo",
+  "main": "worker/index.mjs",
+  "compatibility_date": "2026-12-08",
+  "assets": { "directory": "./dist", "binding": "ASSETS", "run_worker_first": ["/api/*"] },
+  "ai": { "binding": "AI" }
+}
